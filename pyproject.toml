@@ -24,9 +24,9 @@ dependencies = [
 
 [project.urls]
 Repository = "https://github.com/matthewdeanmartin/bot_mail"
-Documentation = "https://bot_mail.readthedocs.io/en/latest/"
+Documentation = "https://bot-mail.readthedocs.io/en/latest/"
 Changelog = "https://github.com/matthewdeanmartin/bot_mail/blob/main/CHANGELOG.md"
-homepage = "https://github.com/matthewdeanmartin/bot_mail"
+homepage = "https://matthewdeanmartin.github.io/bot_mail/"
 issues = "https://github.com/matthewdeanmartin/bot_mail/issues/"
 
 [project.scripts]

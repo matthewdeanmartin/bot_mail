@@ -1,5 +1,7 @@
 # bot_mail — Slowmail
 
+[Product page](https://matthewdeanmartin.github.io/bot_mail/)
+
 `bot_mail` (codename **Slowmail**) is a local-first, email-shaped chat client for
 slow local LLMs. You "email" a chat bot at `chat@localhost`; a background worker
 polls the mailbox like any other mail user, calls a local model (Ollama), and
